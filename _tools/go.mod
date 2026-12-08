@@ -2,7 +2,7 @@ module github.com/m0t0k1ch1-go/sqlutil/_tools
 
 go 1.27
 
-toolchain go1.27.3
+toolchain go1.27.4
 
 tool honnef.co/go/tools/cmd/staticcheck
 
