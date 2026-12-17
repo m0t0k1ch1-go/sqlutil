@@ -1,0 +1,12 @@
+name: vulncheck
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: 0 1 * * *
+      timezone: Asia/Tokyo
+  workflow_dispatch:
+jobs:
+  vulncheck:
+    uses: m0t0k1ch1-go/workflows/.github/workflows/vulncheck.yaml@main
